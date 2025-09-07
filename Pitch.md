@@ -1,5 +1,4 @@
-Imagine having a professional advisor available 24/7 who not only helps you discover your ideal career path but also shows you real job openings and tells you exactly what steps to take to get them. 
+On average, an applicant sends 30 to 150 applications before getting a job. This is even worse if you are a recent graduate or have no experience. That is why we, Samuel Serpa, Camilo Moreno and David Rodriguez, developed PathWise to solve these problems. 
+Path wise is an AI-powered web platform integrated with the OpenAI API and built in Python that, based on your skills, experience, and goals, creates a personalized career roadmap and connects you with job opportunities in real time.
 
-Our product, Pathwise,created by us “names” is an AI-powered web platform that, based on your skills, experience, and goals, creates a personalized career roadmap and connects you with real-time job opportunities.
-
- In a saturated and competitive job market, we help users move from uncertainty to action, guiding them clearly and personally toward their dream job. Our app is already available in Colombia, find your dream job today and start planning your career. If you’re interested, we’ll contact you this afternoon
+In a saturated and competitive labor market, we help users move from uncertainty to action, guiding them in a clear and personalized way towards their dream job.
