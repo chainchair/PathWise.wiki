@@ -56,4 +56,5 @@ Below is the **relational model** for the current Django codebase (apps: `users`
 - `created_at` on **Roadmap** is indexed for quick sorting/history.
 ## wireframe
 https://www.figma.com/make/ablEHqmB7Mwjj61o9Y2oAJ/Dise%C3%B1ar-wireframe-landing-page?node-id=0-1&t=9J4sQwzc3C4npnNr-1
-
+## Video
+https://youtu.be/wVAsVkkLZNo
