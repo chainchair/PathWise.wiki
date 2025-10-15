@@ -1,14 +1,23 @@
 # 
-<img width="942" height="969" alt="Untitled Diagram drawio (2)" src="https://github.com/user-attachments/assets/89c1f7e6-173f-4259-ad0b-03af8ac95127" />
+
+<img width="1495" height="1270" alt="deployment drawio" src="https://github.com/user-attachments/assets/380155e0-1bee-46cb-9f2a-26e7d8546eb3" />
+
 
 
 ## 
-<img width="2958" height="697" alt="Untitled Diagram drawio (1) (1)" src="https://github.com/user-attachments/assets/d3e452f5-804d-4304-8d01-ca359f8e8198" />
+<img width="3385" height="1745" alt="component drawio" src="https://github.com/user-attachments/assets/d2ce0d09-ef8b-460b-a47c-5faa26471aa4" />
+
 
 ### 
 
-<img width="1723" height="1052" alt="Untitled Diagram drawio (3)" src="https://github.com/user-attachments/assets/4b2d5090-4a3d-462a-8870-a8a2c75eb403" />
+<img width="1338" height="1744" alt="ERD drawio" src="https://github.com/user-attachments/assets/39517ea2-8737-4016-a074-74ef4addcd60" />
 
+# Summary of changes
+The Deployment Diagram was updated to represent a production-ready architecture instead of a local development setup. The new version separates the system into a Reverse Proxy (Nginx) for HTTPS and load management, a dedicated Django Application Server, a PostgreSQL database for production (with SQLite noted as a development fallback), an external object storage service for static and media files, and the OpenAI API as an external dependency. A .env / Secrets boundary was also added to illustrate secure management of API keys and credentials.
+
+The Component Diagram was revised to explicitly show the interdependencies between Django applications and the underlying framework. It now depicts each app (home, users, initialSurvey, roadmap) with its internal modules (models, views, forms, templates), and includes arrows indicating how roadmap depends on initialSurvey, and initialSurvey depends on users. The diagram also clarifies how all apps interface with Django’s core services (ORM, Templates, and Auth) and external APIs, making maintenance easier.
+
+Finally, the Data Model (ERD) was refined to align with the actual database schema implemented in the current codebase. The relationships were corrected to show proper one-to-one and optional connections between User, Profile, Survey, and Roadmap. Nullable foreign keys and on_delete behaviors were specified and timestamp fields (created_at, updated_at) were added to improve traceability. The ERD now reflects a normalized and consistent Django model structure.
 
 # Deliverable 2 — Updated UML for current Django code
 
