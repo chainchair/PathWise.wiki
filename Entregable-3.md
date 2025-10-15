@@ -1,6 +1,6 @@
 
 
-# Architecture and data 
+# 1. Architecture and data 
 
 <img width="1495" height="1270" alt="deployment drawio" src="https://github.com/user-attachments/assets/380155e0-1bee-46cb-9f2a-26e7d8546eb3" />
 
@@ -21,7 +21,7 @@ The Component Diagram was revised to explicitly show the interdependencies betwe
 
 Finally, the Data Model (ERD) was refined to align with the actual database schema implemented in the current codebase. The relationships were corrected to show proper one-to-one and optional connections between User, Profile, Survey, and Roadmap. Nullable foreign keys and on_delete behaviors were specified and timestamp fields (created_at, updated_at) were added to improve traceability. The ERD now reflects a normalized and consistent Django model structure.
 
-# Corporate image 
+#2.Corporate image 
  ##Logo  
 > Este logo todavía no ha sido implementado en la interfaz.
 
@@ -33,7 +33,7 @@ Refleja el propósito de **Pathwise**: acompañar al usuario en su desarrollo pr
 
 ---
 
-# 4. Paleta de colores  
+## Paleta de colores  
 
 | **Color**     | **Uso**                 | **HEX**   |
 |----------------|-------------------------|------------|
@@ -46,7 +46,7 @@ Refleja el propósito de **Pathwise**: acompañar al usuario en su desarrollo pr
 
 ---
 
-# 5. Capturas de las interfaces  
+##Capturas de las interfaces  
 
 ### Landing Page  
 
@@ -58,5 +58,5 @@ Refleja el propósito de **Pathwise**: acompañar al usuario en su desarrollo pr
 
 ---
 
-### ![alt](url) Roadmap  
-*(Aquí se insertará la imagen o captura correspondiente)*  
+###  Roadmap  
+
