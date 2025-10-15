@@ -21,7 +21,7 @@ The Component Diagram was revised to explicitly show the interdependencies betwe
 
 Finally, the Data Model (ERD) was refined to align with the actual database schema implemented in the current codebase. The relationships were corrected to show proper one-to-one and optional connections between User, Profile, Survey, and Roadmap. Nullable foreign keys and on_delete behaviors were specified and timestamp fields (created_at, updated_at) were added to improve traceability. The ERD now reflects a normalized and consistent Django model structure.
 
-#2.Corporate image 
+# 2. Corporate image 
  ##Logo  
 > Este logo todavía no ha sido implementado en la interfaz.
 
