@@ -22,7 +22,7 @@ The Component Diagram was revised to explicitly show the interdependencies betwe
 Finally, the Data Model (ERD) was refined to align with the actual database schema implemented in the current codebase. The relationships were corrected to show proper one-to-one and optional connections between User, Profile, Survey, and Roadmap. Nullable foreign keys and on_delete behaviors were specified and timestamp fields (created_at, updated_at) were added to improve traceability. The ERD now reflects a normalized and consistent Django model structure.
 
 # 2. Corporate image 
- ##Logo  
+ ## Logo  
 <img width="921" height="614" alt="image" src="https://github.com/user-attachments/assets/15cd5bf2-c144-4c02-9bff-c554c2c558ca" />
 
 > Este logo todavía no ha sido implementado en la interfaz.
@@ -48,7 +48,7 @@ Refleja el propósito de **Pathwise**: acompañar al usuario en su desarrollo pr
 
 ---
 
-##Capturas de las interfaces  
+## Capturas de las interfaces  
 
 ### Landing Page  
 <img width="768" height="351" alt="image" src="https://github.com/user-attachments/assets/a6b1333c-a669-4fb3-be85-2223b669f6af" />
