@@ -29,7 +29,7 @@ Finally, the Data Model (ERD) was refined to align with the actual database sche
 
 ---
 
-## Eslogan  
+## slogan  
 **“Construye tu futuro, paso a paso.”**  
 Refleja el propósito de **Pathwise**: acompañar al usuario en su desarrollo profesional mediante una guía personalizada impulsada por inteligencia artificial.
 
