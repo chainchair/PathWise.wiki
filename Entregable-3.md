@@ -20,3 +20,43 @@ The Deployment Diagram was updated to represent a production-ready architecture 
 The Component Diagram was revised to explicitly show the interdependencies between Django applications and the underlying framework. It now depicts each app (home, users, initialSurvey, roadmap) with its internal modules (models, views, forms, templates), and includes arrows indicating how roadmap depends on initialSurvey, and initialSurvey depends on users. The diagram also clarifies how all apps interface with Django’s core services (ORM, Templates, and Auth) and external APIs, making maintenance easier.
 
 Finally, the Data Model (ERD) was refined to align with the actual database schema implemented in the current codebase. The relationships were corrected to show proper one-to-one and optional connections between User, Profile, Survey, and Roadmap. Nullable foreign keys and on_delete behaviors were specified and timestamp fields (created_at, updated_at) were added to improve traceability. The ERD now reflects a normalized and consistent Django model structure.
+
+# Corporate image 
+ ##Logo  
+> Este logo todavía no ha sido implementado en la interfaz.
+
+---
+
+## Eslogan  
+**“Construye tu futuro, paso a paso.”**  
+Refleja el propósito de **Pathwise**: acompañar al usuario en su desarrollo profesional mediante una guía personalizada impulsada por inteligencia artificial.
+
+---
+
+# 4. Paleta de colores  
+
+| **Color**     | **Uso**                 | **HEX**   |
+|----------------|-------------------------|------------|
+| Azul cielo     | Fondo de secciones      | `#6DD5FA` |
+| Azul medio     | Botones y resaltes      | `#2980B9` |
+| Azul oscuro    | Navbar y footer         | `#0B132B` |
+| Blanco         | Fondo de contenido      | `#FFFFFF` |
+| Gris claro     | Bordes y tarjetas       | `#E0E0E0` |
+| Negro          | Texto principal         | `#1A1A1A` |
+
+---
+
+# 5. Capturas de las interfaces  
+
+### Landing Page  
+
+
+---
+
+###  Iniciar sesión y crear cuenta  
+ 
+
+---
+
+### ![alt](url) Roadmap  
+*(Aquí se insertará la imagen o captura correspondiente)*  
