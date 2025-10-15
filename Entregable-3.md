@@ -23,6 +23,8 @@ Finally, the Data Model (ERD) was refined to align with the actual database sche
 
 # 2. Corporate image 
  ##Logo  
+<img width="921" height="614" alt="image" src="https://github.com/user-attachments/assets/15cd5bf2-c144-4c02-9bff-c554c2c558ca" />
+
 > Este logo todavía no ha sido implementado en la interfaz.
 
 ---
@@ -49,14 +51,22 @@ Refleja el propósito de **Pathwise**: acompañar al usuario en su desarrollo pr
 ##Capturas de las interfaces  
 
 ### Landing Page  
+<img width="768" height="351" alt="image" src="https://github.com/user-attachments/assets/a6b1333c-a669-4fb3-be85-2223b669f6af" />
+<img width="768" height="351" alt="image" src="https://github.com/user-attachments/assets/816905ba-f3dd-4adf-9974-dab175213254" />
+
 
 
 ---
 
 ###  Iniciar sesión y crear cuenta  
+<img width="674" height="524" alt="image" src="https://github.com/user-attachments/assets/a155a739-2c77-4126-ad5e-9ebedf66d586" />
+<img width="682" height="591" alt="image" src="https://github.com/user-attachments/assets/062e4131-00cf-4f69-8336-4e72d75790cb" />
+
  
 
 ---
 
 ###  Roadmap  
+<img width="921" height="889" alt="image" src="https://github.com/user-attachments/assets/cc41d370-04b0-4089-990a-c6b814d7dfbf" />
+
 
