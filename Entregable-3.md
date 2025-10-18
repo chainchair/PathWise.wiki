@@ -69,4 +69,8 @@ Refleja el propósito de **Pathwise**: acompañar al usuario en su desarrollo pr
 ###  Roadmap  
 <img width="921" height="889" alt="image" src="https://github.com/user-attachments/assets/cc41d370-04b0-4089-990a-c6b814d7dfbf" />
 
+# Video
+
+https://youtu.be/gB-MYlpYggs
+
 
