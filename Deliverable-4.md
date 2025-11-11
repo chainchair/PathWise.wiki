@@ -58,7 +58,7 @@ RF-10 | The system should collect feedback from users about the accuracy and use
 <h2><strong>7. Sprint Review</strong></h2>
 <ul>
 <li>
-<p><strong>Pitch:</strong> Presented by Camilo Moreno.</p>
+<p><strong>Pitch:</strong> Presented by David Rodriguez.</p>
 </li>
 <li>
 <p><strong>Demo:</strong> Each member demonstrated key modules:</p>
