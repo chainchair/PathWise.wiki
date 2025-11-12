@@ -7,7 +7,7 @@
 <strong>Proyecto Integrador 1 – 2025-1</strong><br>
 <strong>Integrantes:</strong> Camilo Moreno, David Rodríguez, Samuel<br>
 <strong>Repositorio:</strong> <a href="https://github.com/chainchair/PathWise">https://github.com/chainchair/PathWise</a><br>
-<strong>Video del PMV:</strong> <em><a https://youtu.be/gB-MYlpYggs</a></em></p>
+<strong>Video del PMV:</strong> <a href="https://www.youtube.com/watch?v=gB-MYlpYggs">https://www.youtube.com/watch?v=gB-MYlpYggs</a><br>
 <hr>
 <h2><strong>1. Project Requirements</strong></h2>
 
